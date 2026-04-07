@@ -16,7 +16,7 @@
   },
   "devDependencies": {
     "@vitejs/plugin-react": "^4.1.0",
-    "vite": "^5.0.0",
+    "vite": "^8.0.6",
     "eslint": "^8.50.0",
     "@babel/eslint-parser": "^7.22.15"
   }
